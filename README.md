@@ -71,3 +71,7 @@ export default defineConfig([
   },
 ])
 ```
+
+# Sources
+
+https://dev.to/vaatiesther/how-to-build-a-pomodoro-timer-in-react-lad
